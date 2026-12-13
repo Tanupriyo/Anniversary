@@ -51,6 +51,8 @@ iframe{width:100%;max-width:760px;height:340px;border:0;border-radius:16px;box-s
 
 footer{background:var(--wine);text-align:center;padding:3rem 1rem}
 footer .script{font-size:2.4rem;margin-bottom:.5rem}
+.credits a{color:var(--gold);text-decoration:none}
+.credits a:hover,.credits a:focus{color:var(--rose)}
 
 .reveal{opacity:0;transform:translateY(30px);transition:1s}
 .reveal.in{opacity:1;transform:none}
