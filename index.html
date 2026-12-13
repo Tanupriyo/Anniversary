@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Golden Anniversary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<div id="intro">
+  <div>
+    <p class="small">Celebrating 50 golden years</p>
+    <h1 class="script" id="introNames"></h1>
+    <p class="small pulse">Tap to enter ♥</p>
+  </div>
+</div>
+
+<button id="musicBtn" aria-label="Toggle music">♪</button>
+
+<header class="hero">
+  <div>
+    <p class="small">Golden Anniversary</p>
+    <div class="gold-num" id="years"></div>
+    <h1 class="script" id="heroNames"></h1>
+    <p class="years">fifty golden years of love</p>
+  </div>
+</header>
+
+<section id="countdown">
+  <h2>Counting down to our golden anniversary</h2>
+  <div class="grid">
+    <div><b id="d">00</b><span>Days</span></div>
+    <div><b id="h">00</b><span>Hours</span></div>
+    <div><b id="m">00</b><span>Minutes</span></div>
+    <div><b id="s">00</b><span>Seconds</span></div>
+  </div>
+</section>
+
+<section id="reveal" class="dark">
+  <h2>Scratch to reveal our golden day</h2>
+  <div class="card">
+    <div class="prize"><small>Our 50th anniversary</small><strong id="dateText"></strong></div>
+    <canvas id="scratch"></canvas>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Fifty years of memories</h2>
+  <div class="viewport" id="viewport">
+    <div class="track" id="track">
+      <img src="img/img1.jpg" alt="Our memory 1" draggable="false">
+      <img src="img/img2.jpg" alt="Our memory 2" draggable="false">
+      <img src="img/img3.jpg" alt="Our memory 3" draggable="false">
+      <img src="img/img4.jpg" alt="Our memory 4" draggable="false">
+    </div>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section id="location">
+  <h2>Join us</h2>
+  <p id="venueInfo"></p>
+  <iframe id="map" loading="lazy" allowfullscreen title="Venue map"></iframe>
+  <a id="directions" class="btn" target="_blank" rel="noopener">Get directions</a>
+</section>
+
+<footer><p class="script" id="footNames" front="arial"></p><p class="small">Made by Tanupriyo (grandson of Amarendra and Milanrani)</p></footer>
+<footer class="credits"><p class="small">Music: <a href="https://www.bensound.com/royalty-free-music/track/love" target="_blank" rel="noopener">Love</a> by Bensound</p></footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
